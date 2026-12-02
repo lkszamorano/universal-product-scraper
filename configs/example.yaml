@@ -1,0 +1,27 @@
+name: example-shop
+domains:
+  - shop.example.com
+fields:
+  product_name:
+    css: "h1.product-title"
+  brand:
+    jsonld: brand.name
+  model:
+    css: "[itemprop='model']"
+  displayed_price:
+    jsonld: offers.price
+  color_names:
+    css: ".product-color"
+groups:
+  specs:
+    row: ".specification"
+    key: ".specification-name"
+    value: ".specification-value"
+  options:
+    row: ".product-option"
+    key: ".option-name"
+    value: ".option-value"
+images:
+  css: "img.product-image"
+  attribute: "data-original"
+  jsonld: image

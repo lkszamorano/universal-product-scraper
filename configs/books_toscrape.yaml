@@ -1,0 +1,16 @@
+name: books-toscrape
+domains:
+  - books.toscrape.com
+fields:
+  product_name:
+    css: "div.product_main h1"
+  displayed_price:
+    css: "div.product_main p.price_color"
+groups:
+  specs:
+    row: "table.table-striped tr"
+    key: "th"
+    value: "td"
+images:
+  css: "div.item.active img"
+  attribute: "src"
